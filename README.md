@@ -17,10 +17,9 @@ This repository contains the dataset and experimental code accompanying the pape
 - **[Language model evaluation](Analysis/Model_Scoring.ipynb):** evaluation of autoregressive and masked language models using perplexity-based bias metrics, with results aggregated across domains and subdomains.
 
 The released dataset and model evaluation results are available in [rubia.tsv](rubia.tsv), [scored_data.tsv](scored_data.tsv), and [statistics.tsv](Analysis/statistics.tsv).
+Some preprocessing stages rely on intermediate data collection and annotation files that are not included in this public release.
 
-The notebooks were originally developed for the research described in the paper. Some preprocessing stages rely on intermediate data collection and annotation files that are not included in this public release.
-
-## Main Folder 
+## Root Folder 
 * *rubia.tsv* - contains the examples included in the dataset
 * *scored_data.tsv* - contains the examples and PPL scores of nine LMs on the examples
 
