@@ -21,7 +21,7 @@ Some preprocessing stages rely on intermediate data collection and annotation fi
 
 ## Root Folder 
 * *rubia.tsv* - contains the examples included in the dataset
-* *scored_data.tsv* - contains the examples and PPL scores of nine LMs on the examples
+* *scored_data.tsv* - contains the examples and PPL scores of nine LMs (plus AI Dungeon as the tenth model) on the examples
 
 ## Analysis
 Contains files related to processing the data and running the experiments
@@ -36,7 +36,7 @@ Contains files related to data collection and the Telegram bot
 * *config.json* - config for the bot. Includes:
   *  paths to files with interface messages (greeting message, error message, etc.)
   *  path to the location where responses should be stored
-  *  bot ids (validator bot id field can be left empty as the validator bot is strictly auxiliary)
+  *  bot ids
   *  lists of domains, tasks included in each domain and their relative frequencies (if one task has freq 1 and another has freq 2, the second will be shown twice as often)
 *  *tasks* - a folder containing txt files with tasks for different subdomains
 *  *interface* - a folder containing txt files with interface messages
