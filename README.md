@@ -10,6 +10,16 @@ Reach us at: [rubiadataset@gmail.com](mailto:rubiadataset@gmail.com).
 
 # Structure of this repo
 
+This repository contains the dataset and experimental code accompanying the paper. The code covers three stages:
+
+- **[Data collection](Data-Collection/Bot-Runtime.ipynb):** a configurable Telegram bot for collecting paired sentences across multiple social bias domains.
+- **[Data preprocessing and validation](Analysis/Preprocess.ipynb):** Russian text normalization, morphological analysis, sentence-pair filtering, semantic deduplication, crowdsourced annotation quality control, and validation result aggregation.
+- **[Language model evaluation](Analysis/Model_Scoring.ipynb):** evaluation of autoregressive and masked language models using perplexity-based bias metrics, with results aggregated across domains and subdomains.
+
+The released dataset and model evaluation results are available in [rubia.tsv](rubia.tsv), [scored_data.tsv](scored_data.tsv), and [statistics.tsv](Analysis/statistics.tsv).
+
+The notebooks were originally developed for the research described in the paper. Some preprocessing stages rely on intermediate data collection and annotation files that are not included in this public release.
+
 ## Main Folder 
 * *rubia.tsv* - contains the examples included in the dataset
 * *scored_data.tsv* - contains the examples and PPL scores of nine LMs on the examples
